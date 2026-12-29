@@ -1,0 +1,16 @@
+Tides/[Ll]ibrary/
+Tides/[Tt]emp/
+Tides/[Ll]ogs/
+Tides/[Oo]bj/
+Tides/UserSettings/
+Tides/.vs/
+Tides/.idea/
+Tides/*.csproj
+Tides/*.sln*
+Tides/Builds/
+Tides/MemoryCaptures/
+Tides/Recordings/
+Tools/Lab/obj/
+Tools/Lab/bin/
+!Tides/Assets/Plugins/**/*.dll
+!Tides/Assets/Plugins/*.dll

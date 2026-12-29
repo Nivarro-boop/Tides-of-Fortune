@@ -1,0 +1,604 @@
+﻿TIDES OF FORTUNE
+Freibeuter des Bernsteinarchipels · Unity-Version 2.2.0
+
+Öffne TidesOfFortune.exe. Die Dateien und Ordner neben der EXE gehören
+dazu, kopiere also immer den ganzen Ordner. Unity muss nicht
+installiert sein.
+
+Beim ersten Start übernimmt das Spiel deine bisherigen Spielstände
+und Einstellungen als Kopie. Die alten Dateien bleiben unverändert.
+
+Über „Pirat gestalten“ legst du Namen und Aussehen fest.
+„In See stechen“ führt zu drei lokalen Spielständen. Wähle einen
+freien Platz und drücke „Neue Reise beginnen“. Eine gespeicherte
+Reise setzt du mit „Weitersegeln“ fort. Über „Reisen verwalten“
+kannst du eine Reise archivieren und in einen freien Platz zurückholen.
+
+M öffnet die Seekarte. „Insel suchen“ findet Inseln nach Namen, Meer
+oder Planquadrat. Enter zeigt den ersten Treffer. Bei Häfen liegt
+das Ziel direkt am Steg. Wähle „Wegpunkt setzen“, dann am Steuer N.
+
+„Inselplan“ unter der Karte zeigt die Orte einer Insel mit Namen:
+Gasthaus, Händler, Werft, Auftragstafel, Gildenhaus, Nachbarn und
+Stadtflagge. Ein Klick auf einen Ort in der Liste zeigt dir den Weg.
+Häfen sind immer eingezeichnet, andere Inseln nach deinem Besuch.
+
+An Bord fährt das Schiff hinter Karte, Rucksack und allen anderen
+Menüs weiter. Unten siehst du Fahrt, Kurs, Ziel und Rumpf. Bei einem
+Angriff, einem Ungeheuer, Land voraus oder kurz vor dem Ziel erscheint
+oben eine Warnung mit dem Knopf „Zum Schiff“. Nur Pause und
+Einstellungen halten das Spiel im Soloabenteuer an, ebenso ein
+verlassenes Fenster.
+
+F2 schaltet die kompakte Anzeige um. Mit Z blendest du die Knöpfe
+für die Maus wieder ein. In der Hafenübung bleiben alle Hilfen sichtbar.
+
+DEIN ERSTER SCHATZ
+
+1. Drücke am Startsteg in Sonnenkai N für die kostenlose Jolle.
+   Wer lieber selbst baut, beginnt mit E. Nach der ersten
+   Materialabgabe bleibt der eigene Bauplatz erhalten.
+2. Drücke F fürs Ruder, dann N für den Lotsen. Er segelt zur
+   Sichelbucht und ankert dort. Mit N oder WASD steuerst du
+   wieder selbst. F9 wechselt bei Bedarf zum Direktruder.
+3. Unterwegs kannst du mit 6 drei Enten zu dir pfeifen.
+   Der Lotse bleibt auf Kurs, auch wenn du alle drei rettest.
+4. Sobald „G  Von Bord gehen“ erscheint, drücke G. Lauf mit W
+   zur Truhe, drehe die Kamera mit der Maus und öffne sie mit E.
+5. Drücke F für den Rückweg ans Ruder. Im entspannten Abenteuer
+   klappt das beim ersten Schatz direkt vom Fundort aus, wenn dein
+   Boot höchstens 41 m entfernt vor Anker liegt. Sonst folgst du
+   dem Bootssymbol und drückst F in der Nähe des Schiffs.
+6. N bringt dich mit dem Lotsen zurück. Drücke nach der Ankunft
+   im Hafen noch einmal N für 255 Gold und 110 EP. Mit J wählst
+   du den nächsten Auftrag. F1 öffnet die Hilfe zur aktuellen Lage.
+
+ENTSPANNT SPIELEN
+
+Diese Hilfe ist im Einzelspieler voreingestellt. Du kannst sie
+jederzeit unter Einstellungen > Spiel umschalten. Dein Spielstand
+und deine bisherigen Erfolge bleiben dabei erhalten.
+
+• Du und dein Boot nehmen etwa halb so viel Schaden. Auf Grund
+  laufen kostet keine Rumpfpunkte. Mit voller Besegelung und
+  einfacher Steuerung bist du auf freier See schneller.
+• Nach fünf Sekunden ohne Treffer beginnt deine Erholung. Der Hunger
+  sinkt halb so schnell und kostet dich bei leerer Leiste kein Leben.
+• Sichere dein Boot im Hafen mit Anker oder Leinen und bleib in
+  diesem Hafen. Sechs Sekunden nach dem letzten Treffer beginnt
+  die kostenlose Reparatur. Wenn der Rumpf wieder heil ist,
+  richtet die Werft auch die Takelage und das Ruder.
+• An Land halten Menüs im entspannten Soloabenteuer die Spielzeit
+  an. An Bord fährt das Schiff weiter.
+  In Netzwerkspielen läuft die Welt weiter. Für die Hafenübung
+  und den Segelkurs gelten ihre eigenen Regeln.
+
+DIE ENTENFLOTTE
+
+Zwischen Sonnenkai und Sichelbucht treiben Käpt’n Quak, Krümel
+und Prinz Paddel. Drücke auf dem Schiff oder beim Schwimmen
+die 6, sobald der Hinweis erscheint. Du kannst die Aktion auch
+mit Z und einem Klick auswählen. Der Pfiff reicht 34 m weit.
+In weniger als 8,5 m Entfernung folgt dir die Ente von selbst.
+
+Die ersten beiden Rettungen bringen je 10 Gold und 10 EP, die
+dritte bringt 60 Gold und 40 EP. Jede Ente zählt einmal pro
+Profil. Auf dem Rückweg kannst du verpasste Enten noch retten.
+J > Entenflotte zeigt die Fundorte. Dort kannst du einen Kurs
+setzen oder die Begleiter am Schiff ausblenden. Hast du schon
+eine Ente und ist keine weitere in Rufweite, startet 6 auf See
+den Entenchor. In den Übungen wählt 6 weiterhin den Segelkurs
+„Aufkreuzen“.
+
+HAFENÜBUNG
+
+Wähle im Hauptmenü „Hafenübung“. Das Übungsboot fährt bereits
+mit Segelstufe 1 auf Sonnenkai zu. Die Übung läuft ohne Gegner
+und speichert nichts. Sie ist eine Spielsimulation ohne Anspruch
+auf zertifizierte Ausbildung.
+
+Wähle die Übung mit 1, 2 oder 3 oder in der Pause mit Esc.
+N startet stets die ausgewählte Übung neu. Im Training ersetzen
+diese Tasten die Schnellzugriffe des Abenteuers.
+
+1  OSTSEITE
+
+1. Lass den Hauptsteg links. A und D bewegen das Ruder. Erst mit
+   Fahrt durchs Wasser dreht das Schiff. Bei Rückwärtsfahrt kehrt
+   sich die Wirkung um. Auf See versetzt der Wind das Boot seitlich.
+2. Beobachte die Anzeige unten. „Kai“ misst den Längsabstand zur
+   Mitte des Liegeplatzes, „quer“ den Abstand zum Stegrand. Tippe
+   bei etwa 23 m einmal S an. Die Segel gehen auf 0, das Boot läuft aus.
+3. Drücke X zum Festmachen. Zulässig sind höchstens 6 m längs,
+   2,55 m quer, 18° Abweichung und 1,2 m/s bei Segel 0 und freiem
+   Anker. G bringt dich an Land. Zurück am Boot mit F ans Ruder.
+4. Löse mit X die Leinen. Tippe S für Rückwärtsfahrt und fahre
+   über 23 m nach Süden aus dem Liegeplatz. Erst dann zählt das
+   Manöver. N startet den Anlauf neu. Esc öffnet die Pause.
+
+2  WESTSEITE BEI SEITENWIND
+
+Der Steg bleibt rechts. Der Westwind versetzt dich bei Anfahrt
+um etwa 0,17 m/s nach Osten. Korrigiere zu Beginn mit einem kurzen
+D-Impuls und beobachte den Kurshinweis. Mit A steuerst du gegen.
+Bleibe parallel genug, um auf der linken Seite des Stegs mit X
+festzumachen. Löse die Leinen und fahre wieder nach Süden frei.
+Im Abenteuer wirkt die seitliche Abdrift außerhalb der Schutzzone.
+Hier wird sie für die Übung gezielt auch im Hafen simuliert.
+
+3  ANKERKREIS
+
+Halte zunächst Segel 1. Tippe bei etwa 23 m Abstand zur Kreismitte
+einmal S an und lass das Boot bei Segel 0 auslaufen. Warte, bis die
+Schiffsmitte im Kreis ist und die Fahrt höchstens 1,2 m/s beträgt.
+Halte erst jetzt die Leertaste (0,7 s). Ein zu schneller oder früher
+Wurf zählt als Fehlversuch. Die Schiffsmitte muss im
+goldenen Kreis (4 m Radius) zur Ruhe kommen. Nach vier Sekunden
+Halt lichtest du mit gehaltener Leertaste den Anker. Das Spiel zeigt
+Auslauf und Zielabweichung an. Bei einem Fehlversuch hilft N.
+
+KAMERA
+
+Bewege die Maus zum Umschauen. Z, kurzer Rechtsklick oder Mittelklick
+geben den Zeiger frei und fangen ihn wieder ein. Menüs geben die Maus
+automatisch frei. F5 wechselt zwischen Ego- und Außenansicht.
+In der Ego-Ansicht siehst du deine Arme, die Handschuhe und die
+ausgerüstete Waffe. Am Ruder folgen die Hände dem Steuerrad.
+Das Fadenkreuz gibt die Angriffsrichtung an. F5 fängt beim Wechsel
+in diese Ansicht die Maus ein. An Deck rollt der Horizont mit dem
+Schiff. Beim Schwimmen nach vorn (W) tauchst du ab, wenn du nach
+unten schaust, und steigst auf, wenn du nach oben schaust.
+Unter Einstellungen > Grafik stellst du Helligkeit und Sichtfeld
+ein. Die Außenkamera hat 35 bis 100 Grad, die Ego-Kamera je nach
+Einstellung etwa 64 bis 97 Grad. Unter Ton regelt „Brandung“ die
+Wellen getrennt. Das Spiel merkt sich deine Einstellungen.
+
+DEIN EIGENES BOOT
+
+Deine Reise beginnt am Sonnenkai ohne Schiff. Neben dem Steg liegt
+ein Bauplatz. Für den Eigenbau gibt es vier Phasen. Lege den Kiel,
+setze die Spanten, baue den Rumpf und stelle Mast und Segel auf.
+Sammle mit E Treibholz und Fasern am Strand und Erz auf der Insel.
+Mit K stellst du aus
+Treibholz Planken her. Die Werft kann fehlende Planken auch direkt
+aus Holz in Rucksack und Laderaum sägen. Mit E baust du ein, was du
+dabeihast. Die Box links zeigt, was noch fehlt. Freunde aus deiner
+Crew können Material beisteuern. Nach dem Stapellauf gibst du dem
+Boot unter H einen Namen.
+
+SCHWIMMEN UND TAUCHEN
+
+Im Wasser treibst du mit dem Kopf über den Wellen und hebst und
+senkst dich mit dem Seegang. Mit WASD kraulst du, Umschalt schwimmt
+schneller und kostet Ausdauer. Lässt du los, gleitest du aus. Strg
+taucht ab, unter Wasser schwimmst du Brust. Lässt du Strg los, treibt
+dich die Luft in der Lunge langsam nach oben, die Leertaste bringt
+dich schnell an die Oberfläche. Unter Wasser sinkt der Luftbalken.
+Springst du vom Deck, tauchst du tief ein und kommst von selbst
+wieder hoch. In offener See versetzt dich die Strömung, nah am Ufer
+nicht. An Bordwänden gleitest du entlang; mit E gehst du von dort
+an Bord. Unter dem Kiel kannst du hindurchtauchen. Das gilt auch
+für fremde Schiffe.
+
+DIE ERSTE SCHATZFAHRT
+
+Am Steg gehst du mit E an Bord oder mit F direkt ans Ruder.
+Mit der einfachen Bootssteuerung legt W ab. Halte W für volle Fahrt
+und lenke mit A und D zum goldenen Kompasssymbol. S bremst. Halte
+S länger, um rückwärts zu fahren. F9 wechselt zum Handruder. Dort
+lichtest du erst den Anker mit der Leertaste oder löst mit X die
+Leinen. Die Hafenübungen behalten ihre eigene Steuerung.
+
+Halte die Leertaste 0,7 s, um vor der Sichelbucht zu ankern. Warte
+auf den Halt. Gehe mit G von Bord und öffne die Truhe mit E.
+Nach der Rückkehr in einen Hafen kannst du den Auftrag mit N oder
+im Logbuch unter J abschließen. Unter Einstellungen > Spiel kannst
+du die Missionstipps und die einfache Bootssteuerung ändern.
+
+M öffnet die Seekarte. Ziehe zum Verschieben und zoome mit dem
+Mausrad. „Welt“ zeigt die neun Meere. Ein Rechtsklick setzt einen
+Wegpunkt. Unter J findest du auch die Expedition „Neun Siegel“.
+
+DAS LEUCHTFEUER
+
+Am Strand von Sonnenkai wartet Nela, die Fischerin. Sprich mit E
+mit ihr. Folge dem Briefsymbol zum Glasbläser Jaro und dann zu Mina
+am Turm. Für die reparierte Linse bekommst du 65 Gold, 40 EP und
+zwei Proviant. Dein normaler Auftrag läuft dabei weiter. In jedem
+der 60 Häfen kannst du das Leuchtfeuer einmal reparieren.
+
+GASTHAUS UND STERNENKOMPASS
+
+Die Leiste unter deiner Ausdauer zeigt den Proviantbedarf. Mit 1
+isst du etwas aus dem Rucksack. Bei höchstens 30 % erholt sich die
+Ausdauer langsamer. Im klassischen Spiel hält ein leerer Magen die
+Heilung an und dein Leben sinkt allmählich bis auf ein Zehntel.
+
+Öffne im Hafen mit E an der Tür das Gasthaus. Warme Speisen heilen,
+die Kapitänsplatte stärkt dich zehn Minuten.
+
+Im Schankraum sitzen, stehen und tanzen 18 Gäste. Mit E kannst du:
+
+   Armdrücken    Am Fass in der Mitte. Drücke die Leertaste, wenn der
+                 Zeiger im grünen Feld steht. Daneben kostet Kraft.
+                 Loslaufen gibt auf. Nach jedem Sieg steigt die
+                 Schwierigkeit bis Stufe vier. Das Training ist gratis.
+   Mittanzen     Vor der Bühne. Nach zehn Sekunden erholt sich deine
+                 Ausdauer drei Minuten lang schneller.
+   Gespräche     Sprich die Lotsen am Tisch links vom Eingang an.
+   Übernachten   An der Treppe hinten links.
+
+„Tee für alle“ in der Speisekarte kostet 60 Gold. Alle Spieler im Raum
+sind danach fünf Minuten gestärkt, und die Gäste stoßen an.
+
+Die Geschichte vom Sternenkompass führt dich durch 21 Kapitel in
+vier Akten. Der alte Lotse Corvin erzählt sie. Kapitel laufen von
+selbst weiter, du nimmst nichts an. Links am Rand steht das laufende
+Kapitel mit deinem Stand. Nach manchen Kapiteln erzählst du in einem
+Gasthaus davon. Das Ende spielt in der Goldenen Möwe in Sonnenkai.
+Unter J > Sternenkompass findest du alle Kapitel. „Ziel anzeigen“
+stellt den Kompass ein, „Vorlesen“ lässt Corvin noch einmal reden.
+
+Dein Boot wächst mit der Geschichte. Sie schickt dich in die Werft,
+Corvin bezahlt vier Umbauten, und zwei größere Schiffe gehören dazu.
+Wimpel, Eisenbänder, Kugeln und Ladung zeigen am Schiff, was schon
+umgebaut ist. Alte Spielstände machen beim passenden Kapitel weiter.
+
+CREW ANHEUERN
+
+Drücke P. Der Reiter „Anheuern“ zeigt vier Leute für dein Schiff:
+
+   Lotsin         60 Gold    Schnellerer Segeltrimm
+   Bootsmann      80 Gold    55 % schnellere Ankerwinde
+   Kanonierin    115 Gold    20 % kürzere Ladezeit
+   Schiffsarzt    95 Gold    Doppelte Erholung außer Gefecht
+
+Anheuern geht in jedem Freihafen, auf dieser Seite oder mit E an den
+vier Marktständen. Du zahlst einmal, dann bleiben sie an Bord.
+Handwerker für den Werfthafen findest du unter H > Mitarbeiter,
+Kommandanten für eroberte Schiffe unter H > Erobert.
+
+DIE CREW HÖRT AUF DICH
+
+Schalte unter Einstellungen > Gespräche das Mikrofon ein. An Bord
+hältst du die 7, sprichst deinen Befehl und lässt los. Unten siehst
+du, was verstanden wurde und was die Crew antwortet. Geht etwas
+nicht, nennt sie den Grund. Beispiele:
+
+   Segel          „Segel setzen“, „Alle Segel“, „Halbe Fahrt“,
+                  „Weniger Segel“, „Segel einholen“
+   Anker, Leinen  „Anker lichten“, „Anker werfen“, „Leinen los“,
+                  „Festmachen“
+   Kurs           „Kurs Nordost“, „Hart Backbord“, „20 Grad
+                  Steuerbord“, „Kurs halten“, „Fahr zum Ziel“
+   Manöver        „Klar zum Wenden“, „Halse“, „Beidrehen“
+   Kampf          „Feuer“, „Feuer Backbord“, „Siehst du Feinde?“
+   Schiff         „Lagebericht“, „Leck flicken“, „Ich bin verletzt“,
+                  „Gib mir das Ruder“
+
+Bei Kurs und Manöver nimmt dir die Crew das Ruder ab. Mit F steuerst
+du wieder selbst. Zum Feuern brauchst du eine Kanonierin an Bord.
+„Nicht feuern“ löst keinen Schuss aus. Ohne angeheuerte Crew
+antwortet der Schiffsjunge Jonte. Steht ein Mitspieler am Ruder,
+bestimmt er den Kurs.
+
+An Land sprichst du mit gehaltener 7 die Leute an, die gerade vor dir
+stehen. Das Mikrofon ist nur offen, solange du die Taste hältst.
+Die Erkennung läuft auf deinem PC. Nichts geht ins Internet, und die
+Aufnahme wird nach dem Erkennen gelöscht. Beim ersten Befehl lädt
+die Erkennung ein paar Sekunden. Sie braucht die deutsche
+Spracherkennung von Windows oder ein vorhandenes Whisper-Modell.
+Fehlt beides, sagt es dir das Spiel.
+
+GROSSE INSELN UND BESONDERE ORTE
+
+Die Inseln ohne Hafen sind größer geworden, das Meer dazwischen auch.
+Im Inneren findest du bis zu sechs besondere Orte je Insel. Eine
+türkise Raute mit Namen zeigt sie ab 48 m Entfernung. Mit E:
+
+   Aussichtsturm         Deckt Inseln im Umkreis auf und markiert
+                         die nächste Truhe.
+   Klare Quelle          Füllt Gesundheit und Ausdauer.
+   Steinkreis            Kompassfragment und Erfahrung
+   Gestrandetes Schiff   Planken, Fasern, Gold
+   Obsthain              Kokosnüsse und Proviant
+   Kapitänsgrab          Gold und eine Perle
+   Verlassene Hütte      Proviant und ein Pulverfass
+
+Turm und Quelle kannst du immer benutzen. Die übrigen Orte sind nach
+15 Minuten wieder gefüllt. Jeder neue Ort bringt einmal Gold und
+Erfahrung, dazu gibt es Prämien für 10, 25, 50 und 100 Orte.
+Je größer eine Insel ist, desto mehr Truhen und Rohstoffe hat sie.
+Die Seekarte (M) zeigt nah herangezoomt alle Orte, die du besucht
+hast. Vom Turm aus siehst du alle Orte der Insel, sie stehen danach
+auch auf der Karte. Die Chronik (L) zählt deine Orte mit.
+
+Alte Spielstände laufen weiter. Du und dein Schiff rücken mit der
+Küste mit. Bauwerke, Truhen und Aufträge bleiben dir erhalten.
+
+HANDKANONE UND BORDGESCHÜTZE
+
+An Land ziehst du mit 5 die Nordstern. Ziele auf einen Gegner und
+schieße mit Linksklick. Die Reichweite beträgt 32 Meter. 5 wechselt
+zurück zum Säbel. In Schutzzonen bleiben die Waffen gesichert.
+
+An Bord bringt dich 5 an ein freies Geschütz. Eine weitere 5
+wechselt die Seite. Du kannst auch zu einem Geschütz laufen und
+es mit E bemannen. Die Maus richtet das Rohr, das Mausrad regelt
+die Weite. Wird der Ring türkis, hat die Zielhilfe einen Gegner
+erfasst. Linksklick feuert die Breitseite. Jede Seite lädt getrennt
+nach. F bringt dich zurück ans Ruder. Mit E oder einer Bewegung
+verlässt du das Geschütz. Ohne Rudergänger hält die Wache unter
+Segeln den letzten Kurs.
+
+HÄFEN UND SCHWARZE FLAGGEN
+
+Alle 60 Häfen haben einen Hauptsteg auf der Südseite. B öffnet die
+Hafenübersicht. In Sonnenkai setzt du dort Kurs auf Port Azura.
+Sprich am Markt mit E oder wähle in der Übersicht einen Stand.
+Frage nach Rat, öffne das zugehörige Angebot oder wirb ein Mitglied
+für deine Bordcrew an. Jeder Beruf kann einmal besetzt werden.
+Lotsin, Bootsmann, Kanonierin und Schiffsarzt verbessern Fahrt,
+Ankerwinde, Nachladezeit und Erholung. Die Crew bleibt im Spielstand.
+
+Sichere im fremden Hafen dein Schiff mit Leinen oder Anker.
+Unter B kannst du einen Kapitän herausfordern. Fahre südlich aus
+der Schutzzone. Der rote Kompassmarker zeigt den Gegner. Weiche
+den Salven aus. Drücke 5 am Ruder, ziele und feuere mit Linksklick.
+Pro Hafen gibt es einmal Kopfgeld.
+Offene Herausforderungen werden beim Neuladen zurückgesetzt.
+
+Schiffe stoßen sich gegenseitig ab. Langsames Anlegen längsseits
+schadet nicht. Ab etwa 3 kn Aufprall nehmen beide Rümpfe Schaden, der
+kleinere mehr. Rammen ist ein Angriff: in der Schutzzone und unter
+Crewmitgliedern gibt es keinen Schaden, gegen andere Spieler nur mit
+PvP. Ein gerammtes Feindschiff wird zur Seite gedrückt.
+
+SCHÄTZE UND BEUTE
+
+Öffne I > Beute und lass dir eine ungeöffnete Truhe auf deiner Insel
+anzeigen. Mit E hebst du den Schatz. Gold und ein Teil der Funde
+landen direkt bei dir. Hole zusätzliche Waren unter I > Beute
+einzeln oder gesammelt in deinen Rucksack.
+
+„Schmugglerlager suchen“ setzt einen Kurs zum roten Wimpel.
+Besiege beide Wachen, geh zur Truhe und plündere das Lager mit E.
+Truhen und Lager füllen sich nach vier Minuten Spielzeit wieder.
+
+SCHIFFE ENTERN
+
+Schwäche den gegnerischen Rumpf mit einer Breitseite am Geschütz.
+Bei höchstens 52 % kannst du längsseits gehen. Drücke beim
+Enterhinweis E. Du schwingst am Seil auf das fremde Deck.
+Greife mit Linksklick an, blocke mit Q und weiche mit C aus.
+Besiege zuerst die Deckmannschaft. Dann stellt sich der Kapitän
+zum Duell.
+
+Holt er aus, blocke mit Q oder weiche mit C aus. Danach ist seine
+Deckung kurz offen und deine Hiebe treffen härter. Pariert er, warte
+ab: Wer in die Parade schlägt, bekommt sofort einen Gegenhieb.
+
+Der Sieger bekommt beide Schiffe. Gewinnst du, übernimmst du das
+Schiff mit E samt Beute. Verlierst du, segelt der Kapitän mit deinem
+Schiff davon und du erwachst im Heimathafen mit deinem nächsten
+Schiff. Die Jolle ersetzt dir die Werft. Mit G kannst du dich jederzeit
+zurückziehen, das kostet kein Schiff. Kämpft ein Crewmitglied noch auf
+dem Deck, geht das Duell weiter.
+
+Dein verlorenes Schiff kreuzt dort, wo du es verloren hast. Unter
+H > Erobert setzt du Kurs. Besiege den Kapitän in einem neuen Duell
+oder löse es im Hafen gegen Gold aus.
+
+Die Ladung findest du unter I > Beute. Angriffe auf Handelsschiffe
+kosten dich Ansehen bei der Korallengilde.
+
+EROBERTE SCHIFFE UND KOMMANDANTEN
+
+Bis zu fünf eroberte Schiffe gehören zu dir. Unter H > Erobert setzt
+du einen Kommandanten ein. Drei Leute stehen zur Wahl: Einer bringt
+mehr Gold, einer kämpft besser, einer ist schneller zurück. Dann
+wählst du den Auftrag:
+
+   Eigene Fahrten   Er segelt allein los und bringt alle vier Minuten
+                    Beute. Die Hälfte kommt immer von selbst zu dir,
+                    Gold in die Kasse und Ware unter I > Beute.
+   Mit mir segeln   Das Schiff fährt neben dir und schießt auf Gegner
+                    in der Nähe. Es geht nie verloren: Schwer
+                    beschädigt läuft es den Hafen an.
+   In den Hafen     Die Mannschaft flickt den Rumpf.
+
+Fahrten laufen, solange du spielst. Im Hafen kannst du ein erobertes
+Schiff auch selbst übernehmen oder verkaufen.
+
+SONNENKAI AUSBAUEN UND STÄDTE EROBERN
+
+1. Sonnenkai hat zehn Bauplätze mit je drei Stufen. Öffne mit B
+   „Heimatdorf ausbauen“ oder drücke E am Bauplatz. Speicher und
+   Markthalle gehen sofort, die übrigen ab einer Dorfstufe. Alle
+   30 Ausbaustufen zählen zusammen.
+   Speicher       12 Frachtplätze mehr je Stufe
+   Markthalle     Einkauf 3 % günstiger je Stufe
+   Gießerei       5 % mehr Kanonenschaden je Stufe
+   Werfthalle     Schiffe, Umbauten, Reparatur 8 % billiger je Stufe
+   Crewhaus       Crew flickt den Rumpf auf See bis 80 %
+   Sägewerk       sägt Planken, auch wenn du unterwegs bist
+   Fischerhütte   räuchert Proviant, auch wenn du unterwegs bist
+   Zollhaus       20 % mehr Hafenzölle je Stufe
+   Bastion        6 % mehr Rumpf je Stufe
+   Kapitänshaus   10 Leben mehr je Stufe
+   Planken und Proviant holst du mit E an der Tür oder mit B ab.
+   Fehlendes Material gibt es bei den Händlern.
+2. Wähle unter L > Städte einen fremden Hafen, etwa Port Azura.
+   Sichere dein Schiff dort. Fordere mit B den Verteidiger heraus
+   und besiege ihn südlich des Hauptstegs.
+3. Der Kompass führt zum nächsten Ziel. Du brauchst für die erste
+   Stadt eine Ausbaustufe, für die zweite zwei und so weiter.
+   Ab Stufe neun kannst du alle weiteren Städte einnehmen. Ein
+   bereits besiegter Verteidiger bleibt besiegt.
+4. Geh zu Fuß zur Flagge am Wachturm und drücke E. In dieser Stadt
+   kaufst du nun 4 % günstiger ein. Jede deiner Städte bringt alle
+   zwei Spielminuten 35 Gold. Hole die Zölle mit B in Sonnenkai
+   oder einer eigenen Stadt ab. Nach sechs Zeiträumen ist die Kasse
+   voll. Im Mehrspieler zählt der Besitz für jeden Spieler einzeln.
+5. Im Mehrspieler stehen die Dörfer aller verbundenen Spieler
+   zugleich in Sonnenkai. Sie laden von selbst. Jeder hat dort
+   einen eigenen Platz und baut nur an seinen eigenen Bauwerken.
+   Eine Marke zeigt, wem welches Dorf gehört. Der Gastgeber wohnt
+   am Fahnenmast, dein Kompass führt dich zu deinen Bauplätzen.
+   Sieben Dörfer haben Platz. Ab acht Spielern teilen sich zwei
+   einen Platz: Du siehst dort dein eigenes, sonst das größere.
+   Über eroberten Häfen weht auch die Flagge deiner Mitspieler.
+   Alle Spieler und der Server brauchen dieselbe Version.
+
+STEUERUNG
+
+WASD           Bewegen, am Ruder Segel setzen und Kurs ändern
+Umschalt       Sprinten, am Direktruder mit gesetztem Segel rudern
+Leertaste      Springen, auftauchen; am Ruder 0,7 s halten = Anker
+Strg           Abtauchen (Ego-Ansicht: auch nach unten schauen + W)
+E              Benutzen, an Bord gehen, sammeln, entern
+F              Steuern oder Ruder freigeben
+G              Von oder an Bord gehen
+Linksklick     Säbel, Handkanone oder bemanntes Geschütz
+Q und C        Blocken und ausweichen
+Z              Maus freigeben oder einfangen
+F5             Ego- oder Außenansicht
+F9             Im Abenteuer am Rad Direkt- oder Handruder wählen
+X              Leinen festmachen oder lösen
+N              Startjolle, Lotse, Auftrag abgeben oder Übung neu starten
+Mausrad        Zoom
+Pos1           Kamera zurücksetzen
+1 2 3 4        Proviant, Planke, Pulver, Schatzkarte
+5              An Land Handkanone, an Bord Geschütz oder Seitenwechsel
+6              Enten retten oder Entenchor rufen
+7 halten       Der Crew einen Befehl zurufen (Mikrofon)
+B              Hafenübersicht
+I und K        Inventar und Handwerk
+H              Werft, Flotte, Neubau, Mitarbeiter, eroberte Schiffe
+J und M        Logbuch und Seekarte
+P und T        Crew anheuern, Mitspieler und Nachrichten
+L              Chronik und Städte
+F1             Handbuch
+F3             Bildrate und Netzwerkdaten
+F11            Vollbild ein und aus (auch Alt+Eingabe)
+F10            Fotomodus ein und aus
+F12            Bildschirmfoto
+Esc            Zurück oder Pause
+
+Im Fotomodus blendet F10 die Anzeigen und die Flugbahn am Geschütz
+aus. Mit F12 speicherst du ein Bild. Auch kurz nacheinander gemachte
+Aufnahmen bekommen eigene Dateien. Du findest sie unter
+%APPDATA%\TidesOfFortune\Unity\screenshots.
+
+LOSFAHREN AUS DEM HAFEN
+
+Öffne mit B die Hafenübersicht. „Schiff rufen“ bringt dein freies
+Boot an den Steg. F bringt dich direkt ans Ruder. Mit einfacher
+Steuerung legt W ab. Beim Handruder lichtest du zuerst den Anker
+mit der Leertaste oder löst mit X die Leinen. Sichere dein Schiff
+im nächsten Hafen, bevor du von Bord gehst.
+
+Liegt das Schiff im Hafen, landen Einkäufe im Laderaum. Hole Material
+zum Handwerken erst in den Rucksack. Ohne festgemachtes Schiff geht
+der Einkauf direkt in den Rucksack. Für Umbauten muss dein Boot im
+Hafen liegen.
+
+GRÖSSERE SCHIFFE SELBST BAUEN
+
+Jeder Hafen hat neben dem Anlegesteg einen Werftsteg mit zwei
+Hellingen. Unter H > Neubau wählst du eine Schiffsklasse und legst
+gegen eine Anzahlung den Kiel. Das ist deutlich günstiger als der
+Kauf. Der Neubau entsteht in vier Phasen: Kiel strecken, Spanten
+setzen, Rumpf beplanken sowie Takelage und Geschütze. Jede Phase
+braucht Planken, Eisenerz, Fasern, Seide oder Pulverfässer.
+
+Liefere das Material im Hafen unter H > Neubau oder mit E direkt an
+der Helling. Als Eigner gibst du auch Ware aus dem Laderaum ab, wenn
+dein Schiff in der Nähe liegt. Crewmitglieder bringen eigenes
+Material mit E an die Helling und bekommen dafür Erfahrung. Die Box
+links zeigt, was in der aktuellen Phase noch fehlt.
+
+Nach dem Stapellauf gehört das Schiff zu deiner Flotte und liegt am
+Ende des Werftstegs bereit. Du kannst nur einen Neubau gleichzeitig
+haben. Brichst du ab, bekommst du die halbe Anzahlung zurück.
+
+WERFTHAFEN UND MITARBEITER
+
+Am Fuß des Werftstegs von Sonnenkai liegt ein altes Werftgelände.
+Sobald dein erstes Boot schwimmt, baust du es zum Werfthafen aus.
+Drücke E am Tisch mit den Plänen oder öffne H > Mitarbeiter.
+   Stufe 1   Werfthalle und Tor        120 Gold    6 Planken
+   Stufe 2   Ladekran                  380 Gold   14 Planken
+   Stufe 3   Helgen mit Gerüst         900 Gold   24 Planken
+Jede Stufe bringt vier Arbeitsplätze und Lagerraum für 20 Stück je
+Ware. Ab Stufe 2 arbeiten alle je Stufe 25 % schneller.
+
+Mitarbeiter heuerst du gegen ein Handgeld an, höchstens drei je
+Gewerk:
+                    liefert      Handgeld   Lohn je Stück
+   Holzfäller       Planken         60           8
+   Erzgräber        Eisenerz        70           6
+   Seiler           Fasern          50           4
+   Segelmacher      Seide          110          16
+   Pulvermacher     Pulverfass     120          16
+   Schiffbauer      baut am Neubau  90           4
+Lohn gibt es nur für fertige Stücke. Unter 50 Gold greift er deine
+Kasse nicht an, dann ruht die Arbeit. Ist das Depot voll, machen
+deine Leute Pause und kosten nichts.
+
+Die Ware holst du in Sonnenkai mit „Alles abholen“ in den Rucksack.
+Oder du lässt sie liegen: Schiffbauer nehmen sich das Material aus
+dem Depot und bauen dein bestelltes Schiff Teil für Teil weiter, in
+jedem Hafen und auch, während du segelst. „Material einlagern“
+bringt Baustoffe aus Rucksack und Laderaum ins Depot.
+
+Du siehst deine Leute sägen, hacken, Seile drehen und Ware tragen.
+Sprich sie mit E an. Sie sagen dir, wie die Arbeit läuft und was
+fehlt. Gearbeitet wird, solange du im Spiel bist. Im Mehrspieler
+arbeiten die Leute aller Spieler auf demselben Gelände, jeder für
+seine eigene Kasse und sein eigenes Depot.
+
+KOOP-BOSSKÄMPFE
+
+Weltbosse sind für Gruppen gedacht, lassen sich aber auch allein
+besiegen. Mit jedem Kämpfer in der Nähe bekommt der Boss mehr Leben.
+Alle, die Schaden machen, bekommen die volle Beute, auch ohne
+gemeinsame Crew. Wer am meisten Schaden macht, erhält einen Bonus.
+
+Der Kraken erscheint als Weltereignis auf See. Rote Kreise zeigen,
+wo seine Tentakel gleich einschlagen. Bei zwei Dritteln seines Lebens
+taucht er ab und bricht im lila Strudel wieder hervor. Danach packt
+er Schiffe. Schüsse von anderen Schiffen befreien ein gehaltenes
+Schiff doppelt so schnell.
+
+Der Steinkoloss bewacht große Tempelinseln, zum Beispiel Tor der
+Ahnen gleich bei Sonnenkai. Orange Kreise zeigen seine Bodenschläge.
+Mit C weichst du aus. Hebt er seinen Steinschild, greift ihn von
+hinten an. Später ruft er Wächter zu Hilfe.
+
+Fällt ein Crewmitglied im Kampf, ist es 15 Sekunden bewusstlos.
+Geh hin und rette es mit E. Sonst wacht es im Heimathafen auf.
+
+MEHRSPIELER
+
+Spiel und Server müssen aus demselben Stand stammen (Version 2.2.0,
+Netzprotokoll 24). Ältere Stände werden mit „Serverversion passt
+nicht“ abgewiesen.
+Über „Mehrspieler“ kannst du ein Spiel eröffnen, lokale Server
+suchen oder dich mit einer Serveradresse und einem UDP-Port verbinden.
+Für gemeinsame Schiffe schickst du eine Einladung unter P. Der Empfänger
+nimmt sie unter „Post“ an. Der Server verwaltet jeden Spielfortschritt.
+In einer Netzwerksitzung läuft die Welt auch im Schiffsmenü weiter.
+
+ANZEIGE
+
+Unter Einstellungen > Anzeige wählst du Fenster, Randloses Fenster
+oder Vollbild. Im Fenstermodus stellst du dort
+die Fenstergröße ein oder ziehst das Fenster mit der Maus größer.
+Bei mehreren Bildschirmen legst du fest, wo das Spiel erscheint.
+Die Renderauflösung unter Grafik entlastet schwächere Grafikkarten.
+
+Lokale Daten liegen unter %APPDATA%\TidesOfFortune\Unity.
+Sichere den Ordner saves samt player.key. Gib deine Schlüsseldatei
+nicht weiter. Der Server ordnet ihr deine Onlinefortschritte zu.
+

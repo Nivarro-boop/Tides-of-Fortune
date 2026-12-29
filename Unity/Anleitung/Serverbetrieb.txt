@@ -1,0 +1,66 @@
+﻿TIDES OF FORTUNE  |  Dedizierter Windows-Server
+
+1. Stelle vor dem Start die Werte in server.cfg ein.
+2. Öffne Server-starten.cmd. In Serverlauf.log steht nach erfolgreichem
+   Start „TIDES HOST READY“. Spiel und Server
+   sind dieselbe EXE. Der Server arbeitet ohne Grafikfenster.
+3. Über „Mehrspieler“ verbinden sich Clients per IP-Adresse und UDP-Port.
+   Auf demselben PC ist die Adresse 127.0.0.1. Die Suche im LAN verwendet
+   den Folgeport, standardmäßig 27641. Der Standard-Spielport ist 27640.
+4. Zum Speichern und Beenden öffne Server-stoppen.cmd. Der Server prüft
+   alle fünf Sekunden das Stoppsignal. Warte vor dem Neustart auf den
+   Eintrag SERVER_EXIT im Protokoll.
+
+Spiel und Server müssen aus demselben Stand stammen (Version 2.2.0,
+Netzprotokoll 24). Ältere Spiele erhalten beim Verbinden die Meldung
+„Serverversion passt nicht“. Im Koop hat die Crew 15 Sekunden Zeit,
+um ein bewusstloses Mitglied mit E zu retten. Gerettete Enten werden
+für jedes Profil einzeln gespeichert. Die Option „Entspannt spielen“
+wirkt ausschließlich im lokalen Einzelspieler.
+
+EINSTELLUNGEN
+
+title     Name in der lokalen Serversuche
+port      UDP-Port von 1024 bis 65534
+max       1 bis 32 gleichzeitige Personen
+bind      "*" für alle Schnittstellen oder "127.0.0.1" nur lokal
+listed    true erlaubt Antwort auf lokale Suchanfragen
+pvp       true aktiviert PvP außerhalb von Schutzzonen
+password  "" für offenen Zugang, sonst ein gemeinsames Serverpasswort
+seed      Weltenschlüssel einer neuen Welt
+slot      Eindeutiger Dateiname mit Buchstaben, Ziffern, _ und -
+
+Für eine private Welt setze listed=false und ein eigenes Passwort.
+Optional überschreibt die Umgebungsvariable TIDES_PASSWORD das Passwort.
+Eine bestehende Welt behält ihren Schlüssel. Verwende für eine weitere
+Welt einen anderen Slot und beim Parallelbetrieb auch andere Ports.
+Für Verbindungen aus dem Internet muss der UDP-Spielport von außen
+erreichbar sein. Es gibt keinen zentralen Vermittlungsdienst.
+Eine LAN-Suche veröffentlicht die Welt nicht in einem globalen Verzeichnis.
+
+BEFEHLSZEILE
+
+TidesOfFortune.exe -batchmode -nographics -logFile Serverlauf.log
+  -- --server --stats --port=27640 --slot=bernsteinsee
+(eine Zeile)
+Mit eigener Datei: -- --server --config=D:\Welten\privat.cfg --stats
+
+Die EXE lädt server.cfg neben der Programmdatei. Hinter dem
+Trennstrichpaar --  können die Einstellungen überschrieben werden.
+Für einen eigenen --slot oder eine andere Konfigurationsdatei beendest
+du den Server über eine leere Datei namens <slot>.stop im Ordner saves.
+
+SPEICHERUNG UND MODERATION
+
+Ordner   %APPDATA%\TidesOfFortune\Unity\saves
+<slot>.tide       Welt und Profile
+<slot>.tide.bak   vorheriger Stand
+<slot>-reports.jsonl    Meldungen mit Grund und Profilkennung
+<slot>-blocked.txt      Gesperrte Profilkennungen, eine pro Zeile
+
+Die Sperrliste wird beim Serverstart gelesen. Sorge für regelmäßige
+Kopien der Spielstände und schütze Passwörter und Meldungen. Verwende
+für dieses Spiel ein eigenes Passwort. Spielverkehr und Chat sind
+nicht Ende-zu-Ende-verschlüsselt. Verbindungen sind für bekannte
+Gruppen und kontrollierte Testserver gedacht.
+

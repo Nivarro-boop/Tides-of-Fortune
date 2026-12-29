@@ -1,0 +1,259 @@
+﻿TIDES OF FORTUNE – SEGELN
+Anleitung, Technik, Messwerte und Grenzen (Unity-Version 2.2.0, Stand 29.12.2026)
+
+1  SCHNELLSTART
+
+Spiel: TidesOfFortune.exe öffnen. Aus dem Projekt: Unity/Tides im
+  Unity Hub öffnen, Szene Assets/Game/Tides laden, Play drücken.
+
+Im Abenteuer beginnst du in Sonnenkai. Du kannst dein Boot selbst
+bauen oder vor dem ersten Bauteil mit N eine Jolle übernehmen.
+Drücke am Steg F und am Rad N. Der Lotse setzt Segel, steuert auf
+das Ziel zu und wirft bei der Ankunft den Anker. Mit N oder einer
+Steuerbewegung übernimmst du wieder. Der Lotse steuert mit dem
+Direktruder. Mit F9 wechselst du bei Bedarf zurück zum Direktruder.
+
+Die Option „Entspannt spielen“ gilt nur im Soloabenteuer. Auf freier
+See erhöht sie die Fahrt bei vollen Segeln mit einfacher Steuerung.
+Hafenübungen, Segelkurs und die Messfahrten mit Handruder behalten
+ihre eigene Physik. Die Polartabellen beschreiben diese Messfahrten.
+
+Hauptmenü → „Segelkurs“ startet die Übungsbucht (5 Abschnitte, je etwa
+1 Minute). Tasten 4 bis 8 wählen den Abschnitt, N startet neu, F8
+blendet die Hilfen aus (Wiederholung ohne Hilfen). Die Hafenübung
+(Anlegen, Seitenwind, Ankerkreis) bleibt unter 1 bis 3 erhalten.
+
+Übungsbucht: Wind aus Nord, 12 kn, ruhiges Wasser, keine Strömung.
+  1 Fahrt aufnehmen  Rad übernehmen, Bug nach Osten (090°), Segel setzen.
+  2 Den Wind nutzen  120° raumschots, Vergleich mit 180° vor dem Wind.
+                     Rahen einmal selbst mit Q/R drehen. Anzeige trennt
+                     Fahrt und „Fahrt zum Ziel“ (Projektion auf Zielrichtung).
+  3 Aufkreuzen       075°, dann mit Schwung durch Nord auf 285°.
+                     Geplante Zickzacklinie und echte Spur werden gezeigt.
+  4 Wende und Halse  120° → über Süd auf 240°. Bug/Heck wird markiert.
+  5 Ankern           Segel bergen, ausgleiten, im 7-m-Kreis ankern.
+                     Erfolg erst nach 4 s Halt. Schwojen ist normal.
+
+2  STEUERUNG AM RUDER
+
+F              Rad übernehmen oder freigeben
+E              Rad übernehmen, Crewmitglied retten oder Schiff entern
+5              Auf dem Schiff ans Geschütz oder die Seite wechseln
+6              Enten herbeipfeifen oder den Entenchor starten
+7 halten       Befehl rufen, zum Beispiel „Kurs Nordost“ oder „Klar
+               zum Wenden“. Die Liste steht in Spielstart.txt.
+N              Im Abenteuer Lotsen ein- oder ausschalten. In der Übung Neustart.
+F9             Im Abenteuer zwischen Direktruder und Handruder wechseln
+Umschalt       Mit Direktruder und gesetzten Segeln kurz rudern
+A / D          Ruder-Sollwinkel nach Backbord / Steuerbord (max. 35°,
+               das Ruderblatt folgt mit 53°/s; Anzeige zeigt Ist-Stellung)
+C              Ruder mittschiffs
+W / S          Segelstufe 0–3 setzen / reffen und bergen; unter 0 pullt
+               die Crew achteraus (Riemen)
+Y              Segelgruppe wählen: Fock, Groß, Klüver, Gaffel, Alle
+Q / R          Trimm der Gruppe: Rahen brassen bzw. Schoten fieren/holen
+, / .          Nur gewählte Gruppe reffen / setzen
+T              Autotrimm der Crew an/aus (Einsteiger: an). Manuelle
+               Eingaben haben 3 s Vorrang.
+U / O / V      Crew: „Klar zur Wende“ / „Klar zur Halse“ / Beidrehen
+Leertaste      0,7 s halten: Anker fallen lassen bzw. lichten. Vorher
+               zeigt die Leiste Tiefe, Fahrt und verfügbare Leine.
+X              Leinen am Steg festmachen / loswerfen
+F6             Instrumente: Kurs über Grund, Versatz, wahrer und
+               scheinbarer Wind, Krängung, Tiefe, Trimmhinweis
+F7             Entwickleransicht: Kraftpfeile an den Angriffspunkten
+               (nur Einzelspieler/Host)
+F8             Hilfen im Segelkurs ein/aus
+
+Im Abenteuer sind das Direktruder und die einfache Bootssteuerung
+voreingestellt. Halte W, um selbst abzulegen. Die Crew löst die
+Leinen oder lichtet den Anker. S bremst und zieht das Schiff bei
+längerem Halten rückwärts. A und D drehen den Bug auch rückwärts in
+die gewählte Richtung. Unter Einstellungen > Spiel kannst du die
+einfache Bootssteuerung abschalten. Dann musst du den Anker mit der
+Leertaste lichten und die Leinen mit X lösen.
+
+Der Lotse folgt zuerst deinem Kartenpunkt, sonst dem aktiven Ziel.
+Er meidet flaches Wasser und Stege. Er macht keine Leinen fest.
+Achte selbst auf andere Schiffe und übernimm im Kampf oder wenn die
+Durchfahrt versperrt ist. Für einen eigenen Kurs öffnest du M und
+setzt mit Rechtsklick einen Wegpunkt. Über J und „Ziel verfolgen“
+kehrst du zur Mission zurück.
+
+Beim Loslassen von A oder D am Direktruder
+stellt die Crew das Ruder mittschiffs und fängt das Nachdrehen ab.
+Auch aus dem Stand kannst du den Bug ausrichten. Beim Anfahren und
+bei Gegenwind unterstützen Riemen die Segel. Halte Umschalt für
+zusätzlichen Schub. Das kostet Ausdauer und funktioniert nur bei
+gelöstem Anker, freien Leinen und unter 6,45 m/s. Das Handruder
+und alle Übungen verwenden die unten beschriebene Segelphysik ohne
+diese Hilfen. Den automatischen Segeltrimm schaltest du mit T um.
+
+Normales HUD: Kompass, Windherkunft, Fahrt durchs Wasser in kn, Ruder,
+Segelzustand (befohlen und tatsächlich getrennt). Wimpel und Segel
+zeigen den scheinbaren Wind an Bord.
+
+3  WAS DIE PHYSIK MACHT
+
+Einheiten intern: m, s, kg, N, rad. Anzeige: kn (1 kn = 1852/3600 m/s)
+und Grad. Weltachsen: x = Ost, z = Süd (Vector2.y), Kurs von Nord im
+Uhrzeigersinn, positive Drehrate = nach Steuerbord. Schiffsachsen:
+x quer (Steuerbord positiv), z nach achtern. Physikvektoren zeigen in
+Bewegungsrichtung; Windanzeigen nennen die Herkunft (Wind AUS Nord
+strömt nach Süden).
+
+Ein fester Schritt von 1/60 s und
+genau ein Starrkörper je Schiff (SimSailing.cs). Der Kern läuft
+auf dem Server bzw. im Einzelspieler lokal; Jolt wird für Schiffe nicht
+verwendet, weil die bestehende Architektur die Simulation als reine,
+deterministische Serverlogik führt. Das alte Fahrmodell (direkte
+Vorgabe von Tempo und Kurs) ist entfernt.
+
+Für jeden Angriffspunkt P:  vP = vSchwerpunkt + ω × r
+  scheinbarer Wind am Segel  = Luft über Grund − vP
+  Anströmung am Ruder       = Wasser über Grund − vP
+  Fahrt durchs Wasser       = vSchiff − vStrömung
+  wahrer Wind zum Wasser    = Luft über Grund − vStrömung (Crewtrimm,
+                              Wende-/Halsenlogik)
+Segel: q = ½ ρLuft |v|², Auftrieb = q·A·CL(α) quer, Widerstand = q·A·CD(α)
+längs, stetige Kennlinie über den ganzen Winkelbereich inkl. Abriss und
+Rückseite; Moment = r × F am Druckpunkt. Rahsegel können backstehen und
+achteraus treiben; Schratsegel killen ohne Druck. Hintere Segel schatten
+vordere bei achterlichem Wind ab (geglättete Überdeckung).
+Rumpf: getrennter Längs-, Quer- und Wellenwiderstand (flacher Anstieg
+bis Froudezahl 0,35, ab Rumpfgeschwindigkeit Fn ≈ 0,4 steile Wand),
+Kielwirkung,
+Drehdämpfung, sechs Auftriebspunkte auf derselben Wellenfläche wie der
+Wassershader (gleiche Formel, gleiche Zeitbasis sea.age).
+Seegang: Kabbelwelle überall, dazu lange Dünung auf offener See. Sie
+wächst ab 12 m vor der Küste und ist nach 80 m voll da. Im Sturm ist
+sie am höchsten. Die Kämme sind etwas steiler als die Täler.
+Wellen tragen und schieben: Jeder Auftriebspunkt wird gegen das
+steigende und fallende Wasser gedämpft. Die Wellenneigung drückt den
+Rumpf bergab und dreht ihn. Taucht der Bug aus und schlägt wieder
+ein, bremst das kurz und wirft Gischt.
+Gewicht an Deck: Jede Person zählt 120 kg an der Stelle, an der sie
+steht. Kleine Boote legen sich sichtbar zu ihr hin. Wasser im Schiff
+läuft auf die tiefere Seite.
+Rückstoß: Eine Breitseite krängt das eigene Schiff, ein Treffer das
+getroffene. Auch Rammstöße lassen beide Rümpfe rollen und stampfen.
+Küste und Stege: Der Stoß wirkt an der Stelle, die berührt. Holz
+federt (0,24), Sand schluckt den Stoß (0,07). Das Schiff dreht ab
+und gleitet am Ufer entlang, statt hängen zu bleiben.
+NPC-Schiffe, Treibgut, Enten und Schwimmer liegen auf derselben
+Wellenfläche.
+Ruder: Auftrieb/Widerstand aus lokaler Anströmung, Eintauchtiefe,
+Abriss bei großen Winkeln, Umkehr bei Rückwärtsfahrt.
+Anker: sinkt mit Windengeschwindigkeit, greift erst am Grund, lose und
+gespannte Leine, gedämpfte Zugkraft, Haltekraft 2,7 g·Masse; bricht er
+aus, gleitet er mit 65 % weiter, bis der Zug unter die Hälfte fällt.
+Wind: gemeinsames Feld (Böen, Dreher, Flauten, Lee hinter Inseln),
+stetig in Ort und Zeit, aus Wetter und synchronisierter Weltzeit.
+Schiff gegen Schiff (SimBattle.cs, ship_contacts): Grobtest über
+gedrehte Rechtecke um die Rümpfe (NPC-Schiffe in 64-m-Feldern, alle
+0,25 s neu einsortiert), dann Feintest mit 24 Umrisspunkten je Rumpf
+gegen die Decksform des anderen (deck_edge). Kontaktpunkt und Normale
+sind nach Eindringtiefe gewichtet. Stoß mit Restitution 0,25 und
+Coulomb-Reibung 0,35 einschließlich Drehimpuls; Impuls und Drehimpuls
+bleiben je Kontakt erhalten, Energie nimmt nur ab. Lagekorrektur
+höchstens 0,15 m je Schritt, nach Massen verteilt. NPC-Schiffe sind
+kinematisch: der Stoß ändert ihre Fahrt in Kursrichtung, der Rest wird
+als Versatz und Drehung übernommen und klingt mit 1,2/s ab.
+Schaden erst ab 1,6 m/s (≈ 3,1 kn) Aufprallgeschwindigkeit:
+1,36·v² Rumpfpunkte, nach Massenanteil verteilt (der kleinere Rumpf
+leidet mehr), höchstens alle 1,2 s. Kein Schaden in Schutzzonen und in
+der Hafenübung; zwischen Spielern nur mit PvP und ohne Bündnis;
+Rammen eines NPC zählt als Angriff des Rammenden.
+
+Profile: SimRigProfile.cs. Rumpf (Masse, Tiefgang, Segelfläche,
+Ruderfläche, Leine) und Segeldaten je Gruppe (Anteil, Druckpunkt, Höhe,
+Rah-/Schratsegel, Schotgrenzen, CL-Faktor, CD0, CD90) sind Tabellen.
+Brigg = BRIG (2 Rahmasten, Klüver, Gaffel), Schoner = SCHOONER, beide
+mit demselben Kern. ALLE ZAHLEN SIND GESCHÄTZT (keine Mess- oder
+Modelldaten historischer Schiffe vorhanden). Beispielbrigg (Rumpf 3):
+16,4 m, 6,0 m breit, 16,4 t, 0,94 m Tiefgang, 212 m² Segel.
+Schoner (Rumpf 2): 13,4 m, 5,2 m breit, 5,95 t, 0,80 m Tiefgang,
+142 m² Nennfläche, davon 88 % gesetzt (Fock 26,5 %, Groß 35 %,
+Klüver 16,5 %, Gaffeltopp 10 %). Gaffelbäume kommen nicht ganz
+mittschiffs (mindestens 19°, Klüver 15°) und lassen sich vor dem Wind
+bis 86° fieren. Crew-Regeln für Schratsegel: Platt vor dem Laken bleibt
+der Baum bis 22° „vor dem Laken“ auf seiner Seite (kein Hin- und
+Herschlagen); beim Beidrehen des Schoners wird das Großsegel ganz
+aufgefiert, die Fock steht back.
+
+4  TESTS DER UNITY-VERSION
+
+Die Spielregeln stehen unter Unity/Tides/Assets/Game/Code.
+Im Projektordner prüft folgender Befehl die Schiffsphysik, die
+erste Reise und Schiffsbewegungen im Mehrspieler.
+
+  python Unity/Tools/Test.py sailing collision passages net_sail
+
+Mit dem Unity-Testplayer kommen die Prüfungen im Fenster hinzu.
+
+  python Unity/Tools/Test.py --window first_trip playtest sailshots
+
+Die Polartabellen für Brigg und Schoner liegen als CSV bei.
+
+5  ANNAHMEN UND GRENZEN
+
+- Alle Rumpf- und Segelwerte sind Näherungen für stilisierte Modelle;
+  keine Aussage über historische Genauigkeit.
+- Wellenbewegung des Wassers (Orbitalströmung) ist nicht im Ruder- und
+  Segelstrom enthalten; der Seegang wirkt über Auftrieb und Stampfen.
+- Ankerleine: kurze Leine (Tiefe + 0,4 m), Haltekraft unabhängig vom
+  Leinenverhältnis. Bei mehr als 24–44 m Tiefe (je Rumpf) erreicht der
+  Anker den Grund nicht.
+- Ein ankerndes oder festgemachtes Schiff nimmt keine Segelbefehle an.
+- Kraken-Griff und Festmacher wirken als gedämpfte Federkräfte.
+- Clients sagen Schiffe zwischen Snapshots linear voraus; der Server
+  ist maßgeblich. Fremde Figuren zeichnet der Client 100 ms hinter der
+  geschätzten Serverzeit zwischen zwei Snapshots (bei Paketverlust bis
+  0,15 s fortgeschrieben); NPCs und die eigene Figur ziehen nach.
+- Kollision nur Spielerschiff–Spielerschiff und Spielerschiff–NPC; NPC
+  untereinander weichen über ihre KI aus.
+- F7-Kraftpfeile benötigen die lokale Simulation (Einzelspieler/Host).
+
+6  SCHWIMMEN, TAUCHEN UND EGO-PERSPEKTIVE
+
+Physik (SimVoyage.cs, Server-maßgeblich, fester Schritt 1/60 s):
+  Wasserlinie des Körpers = −0,57 m + Welle (dieselbe Formel wie Rümpfe
+  und Wasser-Shader, Seegangstärke vom eigenen Schiff). Senkrecht: Strg
+  7,5 m/s² nach unten, Leertaste 8,5 m/s² nach oben, sonst Auftrieb
+  höchstens 1,8 m/s² (gefüllte Lunge) bzw. weiche Rückstellung zur
+  Wasserlinie; Widerstand (0,45·|v| + 1,7)·v. Ergebnis: Sinkrate ≈ 2,6 m/s,
+  Aufsteigen ≈ 2,8 m/s, passives Auftreiben ≈ 0,9 m/s. Eintauchen behält
+  80 % der Fallgeschwindigkeit (höchstens 7,5 m/s): ein Sprung vom Deck
+  führt ≈ 1,5 m unter die Wasserlinie, nach ≈ 3 s ist man wieder oben.
+  Waagerecht: Reisetempo 3,9 m/s, getaucht 4,2 m/s, Sprint ×1,45 mit
+  Ausdauerverbrauch; Beschleunigung 7,5 m/s², ohne Eingabe Ausgleiten
+  (nach 3 s < 0,25 m/s). Meeresströmung (bis 0,23 m/s) versetzt
+  Schwimmer ab 1,5 m Wassertiefe, voll ab 5,5 m. Bordwände der eigenen
+  Flotte schieben Schwimmer bis 0,7 m unter dem Tiefgang hinaus,
+  tiefer kann man unter dem Kiel hindurchtauchen.
+Animation (ArtSailor.cs): Geschwindigkeit und Steigrate werden
+  im Client aus der gezeichneten Lage geschätzt (Netz: aus den
+  Zwischenlagen der Snapshots).
+  Langsam: Wassertreten (Arme wriggen, Beine treten im Wechsel, Kopf
+  über Wasser). Schneller: an der Oberfläche Kraulen mit gegenläufigen
+  Armkreisen, gebeugter Rückholphase, Körperrollen und Wechselbeinschlag;
+  getaucht Brustzug mit Grätschschlag. Der Körper legt sich waagerecht,
+  beim Abtauchen Kopf voran, beim Aufsteigen aufgerichtet.
+Ego-Perspektive mit F5
+  Der Körper dreht sich mit dem Blick. Das eigene Weltmodell wirft
+  noch Schatten. Die Nahansicht zeigt eigene Modelle für Ärmel,
+  Handschuhe, Hände und Säbel. Die Hände greifen ans Rad und folgen
+  dem Ruderausschlag. Beim Schwimmen wechseln Kraul- und Brustzug.
+  Die Kamera nutzt regulär 74° vertikales Sichtfeld. Der Regler in
+  den Grafikeinstellungen passt beide Perspektiven an.
+  W mit Blick nach unten taucht ab, W mit Blick nach oben steigt auf.
+  Z, Mittelklick oder ein kurzer Rechtsklick lösen den Mauszeiger.
+  In Version 2.2.0 verwenden Spiel und Server Netzprotokoll 24.
+
+7  WEITERE ANLEITUNGEN
+
+  Die Anleitung für Heimatausbau, Herrschaft, Entern, Handel und
+  Beute steht in Spielstart.txt. Die Materialquellen stehen in
+  Lizenzen/Materialien.txt. Die Quelldateien der Nahansicht und der
+  Schatztruhe liegen im Projekt unter tools. Die Spielversion
+  benötigt weder Blender noch eine Netzwerkverbindung im Einzelspiel.

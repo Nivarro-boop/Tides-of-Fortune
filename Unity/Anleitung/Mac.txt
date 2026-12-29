@@ -1,0 +1,24 @@
+TIDES OF FORTUNE AUF DEM MAC
+
+Das Programm läuft auf Macs mit Intel-Prozessor und mit Apple-Prozessor
+(M1 und neuer). Es braucht macOS 12 oder neuer.
+
+INSTALLIEREN
+1. Ziehe "Tides of Fortune" auf den Ordner "Applications" (Programme).
+2. Öffne das Spiel aus dem Ordner Programme, nicht aus diesem Fenster.
+
+ERSTER START
+Das Spiel ist nicht bei Apple beglaubigt. Der Mac blockiert es deshalb
+beim ersten Mal. Wenn du der Quelle vertraust:
+1. Öffne das Spiel einmal und schließe die Warnung.
+2. Öffne Systemeinstellungen > Datenschutz & Sicherheit.
+3. Klicke unten neben "Tides of Fortune" auf "Dennoch öffnen".
+
+GUT ZU WISSEN
+- Für den Sprachchat fragt der Mac nach dem Mikrofon.
+- Die gesprochenen Stimmen der Figuren gibt es bisher nur unter Windows.
+  Alle Gespräche stehen als Text im Spiel.
+- Zum gemeinsamen Spielen brauchen alle dieselbe Version, auch
+  Mitspieler unter Windows.
+- Spielstände liegen unter
+  ~/Library/Application Support/TidesOfFortune/Unity

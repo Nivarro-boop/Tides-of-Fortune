@@ -1,0 +1,62 @@
+TIDES OF FORTUNE – MATERIALQUELLEN
+
+Die folgenden Fotos und Oberflächendaten stammen von Poly Haven.
+Jedes Material enthält die Grundfarbe, eine Normalenkarte im
+OpenGL-Format und die Rauheit in 1K-Auflösung.
+
+Poly Haven veröffentlicht diese Materialien unter CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Brown Leather – Rob Tuytel
+https://polyhaven.com/a/brown_leather
+
+Coast Sand 01 – Rob Tuytel
+https://polyhaven.com/a/coast_sand_01
+
+Denim Fabric – Rob Tuytel
+https://polyhaven.com/a/denim_fabric
+
+Grass Ground – Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+
+Metal Plate – Rob Tuytel
+https://polyhaven.com/a/metal_plate
+
+Rock Face – Greg Zaal (Fotografie) und Dario Barresi (Bearbeitung)
+https://polyhaven.com/a/rock_face
+
+Rough Wood – Rob Tuytel
+https://polyhaven.com/a/rough_wood
+
+Wood Floor Deck – Dimitrios Savva
+https://polyhaven.com/a/wood_floor_deck
+
+
+FIGUREN UND BEWEGUNGEN
+
+Körper, Kleidungsteile, Haare und Bewegungen stammen von Quaternius
+(CC0 1.0) und sind für dieses Spiel in Blender umgebaut.
+Universal Base Characters, Universal Animation Library 1 und 2,
+Modular Character Outfits – Fantasy
+https://quaternius.com
+https://creativecommons.org/publicdomain/zero/1.0/
+
+
+STIMMEN DER BEWOHNER
+
+Alle Stimmen im Spiel sind künstlich erzeugt.
+Keine Stimme gehört einem echten Menschen.
+
+Gespräche: Pocket TTS (Deutsch) – Kyutai, Lizenz CC BY 4.0.
+Umgewandelt für ONNX Runtime von KevinAHM, 8 Bit je Zahl.
+https://huggingface.co/kyutai/pocket-tts
+https://huggingface.co/KevinAHM/pocket-tts-onnx
+https://creativecommons.org/licenses/by/4.0/
+
+Corvins Erzählung und die Besetzung: erzeugt mit Qwen3-TTS VoiceDesign –
+Alibaba Qwen, Lizenz Apache 2.0. Das Modell selbst liegt nicht bei.
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+
+ONNX Runtime 1.32 – Microsoft, Lizenz MIT
+https://github.com/microsoft/onnxruntime

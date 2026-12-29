@@ -1,0 +1,12 @@
+Stimmen der Bewohner: Pocket TTS (Deutsch) von Kyutai
+https://huggingface.co/kyutai/pocket-tts
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Umgewandelt für ONNX Runtime von KevinAHM, 8 Bit je Zahl:
+https://huggingface.co/KevinAHM/pocket-tts-onnx
+Für Tides of Fortune sind die Dateien umbenannt. Die Sprecher in speakers.bin
+und die Wortteile in letters.bin hat tools/voice/cast.py gepackt.
+
+Alle dreizehn Sprecher sind mit Qwen3-TTS VoiceDesign (Alibaba Qwen,
+Apache 2.0) erfunden. Keine Stimme gehört einem echten Menschen.
+Die Sprache entsteht auf diesem Computer.

@@ -1,0 +1,10 @@
+{
+    "name": "Tides.Tests",
+    "references": ["Tides"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "autoReferenced": true,
+    "defineConstraints": ["UNITY_EDITOR || TIDES_TESTS"],
+    "noEngineReferences": false
+}

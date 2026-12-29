@@ -1,0 +1,33 @@
+# Local output and working files
+
+.work/
+dist/
+*.tmp
+*.log
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.exe
+*.dll
+*.zip
+
+# Local worlds, server state and signing material must never ship with the source.
+*.tide*
+*.writing
+*.key
+*.pem
+*.pfx
+*.p12
+*.private
+*.stop
+*-reports.jsonl
+*-blocked.txt
+server.cfg
+settings.cfg
+.env
+.env.*
+/.vs/
+/.vscode/
+/.idea/
+Thumbs.db
+Desktop.ini
